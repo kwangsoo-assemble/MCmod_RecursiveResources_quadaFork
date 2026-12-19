@@ -1,7 +1,7 @@
 # recursive_resources — Recursive Resources quadaFork (MC 1.21.8 · Fabric · 클라 전용)
 
 원작: `enjarai/recursive-resources`(enjarai · chylex · **MPL-2.0**) 태그 `2.7.2+1.21.7` 에서 포크 · 리모트 `upstream` = 원작 · `origin` = `kwangsoo-assemble/MCmod_RecursiveResources_quadaFork`
-설계 정본: 하네스 `projects/mc_repositories/design/재귀_리소스_셰이더/plan.md` (M59) · 한글 README 원본: 하네스 `projects/mc_repositories/readme_ko/MCmod_RecursiveResources_quadaFork.md`
+설계 정본: 하네스 `projects/mc_repositories/design/재귀_리소스_셰이더/plan.md` (M59) · 위키 원본(README 는 영어 겉장): 하네스 `projects/mc_repositories/wiki/MCmod_RecursiveResources_quadaFork/`
 
 ## 빌드
 
