@@ -11,7 +11,7 @@
 ## GitHub · 판
 
 - 작업본을 그대로 올린다 · 매듭마다 로컬 커밋 → 하네스 `repos.py publish recursive_resources`
-- 포크 판 = 원작 판 + 넷째 자리(`2.7.2.1`) · jar 코드가 바뀌면 올리고 🎬 뒤 `repos.py release recursive_resources`
+- 포크 판 = 원작 판 + 넷째 자리(`2.7.2.1`) · jar 코드가 바뀌면 올리고 이 PC 시험이 통과하면 그 턴에 `repos.py release recursive_resources`
 - ⚠ **MPL-2.0** — 고친 파일 · 새 파일은 같은 라이선스로 소스를 공개한다(공개 저장소) · 새 파일 머리에 MPL-2.0 표기
 - 원작 최신을 받을 때: `git fetch upstream` → 판별 가지 · 태그를 보고 병합(1.21.8 판이 없으면 그대로 둔다)
 
